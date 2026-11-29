@@ -1,0 +1,12 @@
+# Credentials
+firmware/**/secrets.h
+
+# Event materials (not project code)
+*Opening Slides.pdf
+WTH 2026 ELECTRONICS WORKSHOP*.pdf
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

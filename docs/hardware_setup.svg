@@ -1,0 +1,333 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900" font-family="Segoe UI, Arial, sans-serif">
+<defs>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#f0f0f0"/><stop offset="0.5" stop-color="#9e9e9e"/><stop offset="1" stop-color="#e0e0e0"/>
+</linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity="0.25"/></filter>
+</defs>
+<rect width="1500" height="900" fill="#e6e6e6"/>
+<text x="60" y="68" font-size="32" font-weight="700" fill="#1f2937">KampungPing · Hardware Setup</text>
+<text x="60" y="100" font-size="17" fill="#4b5563">ESP32-S3-DevKitC-1 + 3 sensors from the 37-in-1 kit · one board, no soldering</text>
+<rect x="598" y="150" width="66" height="595" rx="8" fill="#f7f7f7" stroke="#cfcfcf" filter="url(#sh)"/>
+<line x1="606" y1="178" x2="606" y2="735" stroke="#2563eb" stroke-width="2"/>
+<line x1="656" y1="178" x2="656" y2="735" stroke="#dc2626" stroke-width="2"/>
+<text x="620" y="171" font-size="20" font-weight="700" fill="#2563eb" text-anchor="middle">−</text>
+<text x="642" y="171" font-size="20" font-weight="700" fill="#dc2626" text-anchor="middle">+</text>
+<rect x="617" y="182" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="182" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="197" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="197" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="212" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="212" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="227" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="227" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="242" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="242" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="257" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="257" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="272" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="272" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="287" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="287" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="302" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="302" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="317" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="317" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="332" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="332" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="347" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="347" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="362" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="362" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="377" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="377" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="392" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="392" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="407" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="407" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="422" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="422" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="437" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="437" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="452" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="452" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="467" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="467" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="482" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="482" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="497" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="497" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="512" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="512" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="527" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="527" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="542" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="542" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="557" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="557" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="572" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="572" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="587" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="587" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="602" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="602" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="617" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="617" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="632" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="632" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="647" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="647" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="662" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="662" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="677" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="677" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="692" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="692" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="707" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="707" width="6" height="6" fill="#8f8f8f"/>
+<rect x="617" y="722" width="6" height="6" fill="#8f8f8f"/>
+<rect x="639" y="722" width="6" height="6" fill="#8f8f8f"/>
+<text x="631.0" y="767" font-size="13" fill="#6b7280" text-anchor="middle">breadboard rails</text>
+<rect x="840" y="110" width="150" height="50" fill="#3d3d3d"/>
+<polyline points="850,150 850,122 875,122 875,145 895,145 895,122 915,122 915,145 935,145 935,122 955,122 955,145 975,145 975,125" fill="none" stroke="#6b6b6b" stroke-width="3"/>
+<rect x="800" y="150" width="230" height="620" rx="6" fill="#2f2f2f" filter="url(#sh)"/>
+<text x="915" y="171" font-size="11" fill="#bdbdbd" text-anchor="middle" font-family="Georgia, serif">ESP32-S3-WROOM-1</text>
+<rect x="862" y="178" width="106" height="125" fill="#d4d4d4"/>
+<circle cx="915" cy="240" r="30" fill="#bdbdbd"/>
+<path d="M 908.0 241.0 A 10 10 0 0 1 922.0 241.0" fill="none" stroke="#8a8a8a" stroke-width="4" stroke-linecap="round"/>
+<path d="M 902.4 235.4 A 18 18 0 0 1 927.6 235.4" fill="none" stroke="#8a8a8a" stroke-width="4" stroke-linecap="round"/>
+<path d="M 897.5 230.5 A 25 25 0 0 1 932.5 230.5" fill="none" stroke="#8a8a8a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="915" cy="250" r="4" fill="#8a8a8a"/>
+<rect x="895" y="345" width="38" height="62" fill="#111"/>
+<rect x="952" y="378" width="9" height="15" fill="#e5e5e5"/>
+<text x="878" y="462" font-size="10" fill="#e5e5e5" text-anchor="middle">RGB</text>
+<rect x="868" y="468" width="20" height="20" fill="#f5f5f5"/><circle cx="878" cy="478" r="5" fill="#d6c6a8"/>
+<rect x="900" y="525" width="44" height="44" fill="#151515"/>
+<text x="885" y="636" font-size="10" fill="#e5e5e5" text-anchor="middle">BOOT</text>
+<rect x="867" y="642" width="36" height="24" fill="#9e9e9e"/><rect x="873" y="649" width="24" height="10" rx="5" fill="#111"/>
+<text x="955" y="636" font-size="10" fill="#e5e5e5" text-anchor="middle">RESET</text>
+<rect x="937" y="642" width="36" height="24" fill="#9e9e9e"/><rect x="943" y="649" width="24" height="10" rx="5" fill="#111"/>
+<text x="862" y="752" font-size="11" fill="#e5e5e5" text-anchor="middle">UART</text>
+<rect x="830" y="760" width="64" height="42" fill="url(#metal)" stroke="#888"/>
+<text x="968" y="752" font-size="11" fill="#e5e5e5" text-anchor="middle">USB</text>
+<rect x="936" y="760" width="64" height="42" fill="url(#metal)" stroke="#888"/>
+<path d="M 862 812 l -10 18 h 20 z" fill="#16a34a"/>
+<text x="862" y="848" font-size="13" font-weight="600" fill="#16a34a" text-anchor="middle">plug cable here</text>
+<rect x="806" y="185" width="18" height="10" rx="5" fill="#f2c230" stroke="#22c55e" stroke-width="3"/>
+<text x="829" y="194" font-size="11" fill="#f5f5f5" font-weight="700">3V3</text>
+<rect x="806" y="210" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="219" font-size="11" fill="#f5f5f5" font-weight="400">3V3</text>
+<rect x="806" y="235" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="244" font-size="11" fill="#f5f5f5" font-weight="400">RST</text>
+<rect x="806" y="260" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="269" font-size="11" fill="#f5f5f5" font-weight="400">4</text>
+<rect x="806" y="285" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="294" font-size="11" fill="#f5f5f5" font-weight="400">5</text>
+<rect x="806" y="310" width="18" height="10" rx="5" fill="#f2c230" stroke="#22c55e" stroke-width="3"/>
+<text x="829" y="319" font-size="11" fill="#f5f5f5" font-weight="700">6</text>
+<rect x="806" y="335" width="18" height="10" rx="5" fill="#f2c230" stroke="#22c55e" stroke-width="3"/>
+<text x="829" y="344" font-size="11" fill="#f5f5f5" font-weight="700">7</text>
+<rect x="806" y="360" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="369" font-size="11" fill="#f5f5f5" font-weight="400">15</text>
+<rect x="806" y="385" width="18" height="10" rx="5" fill="#f2c230" stroke="#22c55e" stroke-width="3"/>
+<text x="829" y="394" font-size="11" fill="#f5f5f5" font-weight="700">16</text>
+<rect x="806" y="410" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="419" font-size="11" fill="#f5f5f5" font-weight="400">17</text>
+<rect x="806" y="435" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="444" font-size="11" fill="#f5f5f5" font-weight="400">18</text>
+<rect x="806" y="460" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="469" font-size="11" fill="#f5f5f5" font-weight="400">8</text>
+<rect x="806" y="485" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="494" font-size="11" fill="#f5f5f5" font-weight="400">3</text>
+<rect x="806" y="510" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="519" font-size="11" fill="#f5f5f5" font-weight="400">46</text>
+<rect x="806" y="535" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="544" font-size="11" fill="#f5f5f5" font-weight="400">9</text>
+<rect x="806" y="560" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="569" font-size="11" fill="#f5f5f5" font-weight="400">10</text>
+<rect x="806" y="585" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="594" font-size="11" fill="#f5f5f5" font-weight="400">11</text>
+<rect x="806" y="610" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="619" font-size="11" fill="#f5f5f5" font-weight="400">12</text>
+<rect x="806" y="635" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="644" font-size="11" fill="#f5f5f5" font-weight="400">13</text>
+<rect x="806" y="660" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="669" font-size="11" fill="#f5f5f5" font-weight="400">14</text>
+<rect x="806" y="685" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16" stroke-width="1"/>
+<text x="829" y="694" font-size="11" fill="#f5f5f5" font-weight="400">5V</text>
+<rect x="806" y="710" width="18" height="10" rx="5" fill="#f2c230" stroke="#22c55e" stroke-width="3"/>
+<text x="829" y="719" font-size="11" fill="#f5f5f5" font-weight="700">G</text>
+<rect x="1006" y="185" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="194" font-size="11" fill="#f5f5f5" text-anchor="end">G</text>
+<rect x="1006" y="210" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="219" font-size="11" fill="#f5f5f5" text-anchor="end">TX</text>
+<rect x="1006" y="235" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="244" font-size="11" fill="#f5f5f5" text-anchor="end">RX</text>
+<rect x="1006" y="260" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="269" font-size="11" fill="#f5f5f5" text-anchor="end">1</text>
+<rect x="1006" y="285" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="294" font-size="11" fill="#f5f5f5" text-anchor="end">2</text>
+<rect x="1006" y="310" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="319" font-size="11" fill="#f5f5f5" text-anchor="end">42</text>
+<rect x="1006" y="335" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="344" font-size="11" fill="#f5f5f5" text-anchor="end">41</text>
+<rect x="1006" y="360" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="369" font-size="11" fill="#f5f5f5" text-anchor="end">40</text>
+<rect x="1006" y="385" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="394" font-size="11" fill="#f5f5f5" text-anchor="end">39</text>
+<rect x="1006" y="410" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="419" font-size="11" fill="#f5f5f5" text-anchor="end">38</text>
+<rect x="1006" y="435" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="444" font-size="11" fill="#f5f5f5" text-anchor="end">37</text>
+<rect x="1006" y="460" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="469" font-size="11" fill="#f5f5f5" text-anchor="end">36</text>
+<rect x="1006" y="485" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="494" font-size="11" fill="#f5f5f5" text-anchor="end">35</text>
+<rect x="1006" y="510" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="519" font-size="11" fill="#f5f5f5" text-anchor="end">0</text>
+<rect x="1006" y="535" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="544" font-size="11" fill="#f5f5f5" text-anchor="end">45</text>
+<rect x="1006" y="560" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="569" font-size="11" fill="#f5f5f5" text-anchor="end">48</text>
+<rect x="1006" y="585" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="594" font-size="11" fill="#f5f5f5" text-anchor="end">47</text>
+<rect x="1006" y="610" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="619" font-size="11" fill="#f5f5f5" text-anchor="end">21</text>
+<rect x="1006" y="635" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="644" font-size="11" fill="#f5f5f5" text-anchor="end">20</text>
+<rect x="1006" y="660" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="669" font-size="11" fill="#f5f5f5" text-anchor="end">19</text>
+<rect x="1006" y="685" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="694" font-size="11" fill="#f5f5f5" text-anchor="end">G</text>
+<rect x="1006" y="710" width="18" height="10" rx="5" fill="#f2c230" stroke="#b88f16"/>
+<text x="1001" y="719" font-size="11" fill="#f5f5f5" text-anchor="end">G</text>
+<rect x="140" y="186" rx="13" width="93.0" height="26" fill="#f59e0b"/>
+<text x="154" y="205" font-size="14" font-weight="700" fill="#fff">KETTLE</text>
+<rect x="140" y="220" width="250" height="110" rx="6" fill="#1c1c1c" filter="url(#sh)"/>
+<circle cx="152" cy="232" r="5" fill="#e6e6e6"/><circle cx="152" cy="318" r="5" fill="#e6e6e6"/>
+<text x="168" y="320" font-size="13" fill="#e5e5e5">Tilt switch</text>
+<rect x="180" y="248" width="120" height="34" rx="17" fill="url(#metal)" stroke="#777"/>
+<line x1="160" y1="265" x2="180" y2="265" stroke="#bbb" stroke-width="3"/>
+<line x1="300" y1="265" x2="325" y2="265" stroke="#bbb" stroke-width="3"/>
+<rect x="390" y="252" width="30" height="6" fill="#c9c9c9"/>
+<rect x="382" y="248" width="10" height="14" fill="#111"/>
+<text x="376" y="260" font-size="13" font-weight="700" fill="#fff" text-anchor="end">S</text>
+<rect x="390" y="277" width="30" height="6" fill="#c9c9c9"/>
+<rect x="382" y="273" width="10" height="14" fill="#111"/>
+<text x="376" y="285" font-size="13" font-weight="700" fill="#fff" text-anchor="end">+</text>
+<rect x="390" y="302" width="30" height="6" fill="#c9c9c9"/>
+<rect x="382" y="298" width="10" height="14" fill="#111"/>
+<text x="376" y="310" font-size="13" font-weight="700" fill="#fff" text-anchor="end">−</text>
+<rect x="140" y="366" rx="13" width="198.0" height="26" fill="#2563eb"/>
+<text x="154" y="385" font-size="14" font-weight="700" fill="#fff">BATHROOM DOORWAY</text>
+<rect x="140" y="400" width="250" height="110" rx="6" fill="#1c1c1c" filter="url(#sh)"/>
+<circle cx="152" cy="412" r="5" fill="#e6e6e6"/><circle cx="152" cy="498" r="5" fill="#e6e6e6"/>
+<text x="168" y="500" font-size="13" fill="#e5e5e5">Avoid (IR obstacle)</text>
+<rect x="112" y="418" width="40" height="22" rx="11" fill="#e8e8f0" stroke="#999"/>
+<rect x="112" y="450" width="40" height="22" rx="11" fill="#2b2b2b" stroke="#777"/>
+<text x="162" y="433" font-size="10" fill="#aaa">IR out</text>
+<text x="162" y="465" font-size="10" fill="#aaa">IR in</text>
+<rect x="235" y="422" width="34" height="34" fill="#2b6cb0"/><circle cx="252" cy="439" r="10" fill="#e5e7eb"/>
+<path d="M 246 439 h 12 M 252 433 v 12" stroke="#555" stroke-width="2"/>
+<text x="252" y="470" font-size="10" fill="#aaa" text-anchor="middle">range knob</text>
+<circle cx="305" cy="438" r="5" fill="#ef4444"/>
+<text x="305" y="458" font-size="10" fill="#aaa" text-anchor="middle">LED</text>
+<rect x="390" y="432" width="30" height="6" fill="#c9c9c9"/>
+<rect x="382" y="428" width="10" height="14" fill="#111"/>
+<text x="376" y="440" font-size="13" font-weight="700" fill="#fff" text-anchor="end">OUT</text>
+<rect x="390" y="457" width="30" height="6" fill="#c9c9c9"/>
+<rect x="382" y="453" width="10" height="14" fill="#111"/>
+<text x="376" y="465" font-size="13" font-weight="700" fill="#fff" text-anchor="end">VCC</text>
+<rect x="390" y="482" width="30" height="6" fill="#c9c9c9"/>
+<rect x="382" y="478" width="10" height="14" fill="#111"/>
+<text x="376" y="490" font-size="13" font-weight="700" fill="#fff" text-anchor="end">GND</text>
+<rect x="140" y="546" rx="13" width="103.5" height="26" fill="#16a34a"/>
+<text x="154" y="565" font-size="14" font-weight="700" fill="#fff">BEDROOM</text>
+<rect x="140" y="580" width="250" height="110" rx="6" fill="#1c1c1c" filter="url(#sh)"/>
+<circle cx="152" cy="592" r="5" fill="#e6e6e6"/><circle cx="152" cy="678" r="5" fill="#e6e6e6"/>
+<text x="168" y="680" font-size="13" fill="#e5e5e5">Button</text>
+<rect x="200" y="596" width="56" height="56" fill="#3a3a3a" stroke="#111"/>
+<circle cx="228" cy="624" r="19" fill="#0f0f0f" stroke="#555" stroke-width="2"/>
+<circle cx="206" cy="602" r="2.5" fill="#111"/>
+<circle cx="250" cy="602" r="2.5" fill="#111"/>
+<circle cx="206" cy="646" r="2.5" fill="#111"/>
+<circle cx="250" cy="646" r="2.5" fill="#111"/>
+<rect x="390" y="612" width="30" height="6" fill="#c9c9c9"/>
+<rect x="382" y="608" width="10" height="14" fill="#111"/>
+<text x="376" y="620" font-size="13" font-weight="700" fill="#fff" text-anchor="end">S</text>
+<rect x="390" y="637" width="30" height="6" fill="#c9c9c9"/>
+<rect x="382" y="633" width="10" height="14" fill="#111"/>
+<text x="376" y="645" font-size="13" font-weight="700" fill="#fff" text-anchor="end">+</text>
+<rect x="390" y="662" width="30" height="6" fill="#c9c9c9"/>
+<rect x="382" y="658" width="10" height="14" fill="#111"/>
+<text x="376" y="670" font-size="13" font-weight="700" fill="#fff" text-anchor="end">−</text>
+<path d="M 420 280 L 642 280" fill="none" stroke="#e53935" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="420" cy="280" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="642" cy="280" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<path d="M 420 305 L 620 305" fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="420" cy="305" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="620" cy="305" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<path d="M 420 460 L 642 460" fill="none" stroke="#e53935" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="420" cy="460" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="642" cy="460" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<path d="M 420 485 L 620 485" fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="420" cy="485" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="620" cy="485" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<path d="M 420 640 L 642 640" fill="none" stroke="#e53935" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="420" cy="640" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="642" cy="640" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<path d="M 420 665 L 620 665" fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="420" cy="665" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="620" cy="665" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<path d="M 815 190 L 642 190" fill="none" stroke="#e53935" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="815" cy="190" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="642" cy="190" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<path d="M 815 715 L 620 715" fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="815" cy="715" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="620" cy="715" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<path d="M 420 255 L 720 255 L 720 315 L 815 315" fill="none" stroke="#f59e0b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="420" cy="255" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="815" cy="315" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<path d="M 420 435 L 742 435 L 742 340 L 815 340" fill="none" stroke="#2563eb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="420" cy="435" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="815" cy="340" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<path d="M 420 615 L 764 615 L 764 390 L 815 390" fill="none" stroke="#16a34a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="420" cy="615" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="815" cy="390" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<rect x="1085" y="150" width="380" height="590" rx="14" fill="#ffffff" filter="url(#sh)"/>
+<text x="1109" y="192" font-size="21" font-weight="700" fill="#1f2937">Connections</text>
+<rect x="1109" y="220" width="30" height="8" rx="4" fill="#f59e0b"/>
+<text x="1151" y="229" font-size="15" font-weight="600" fill="#111827">Tilt  S</text>
+<text x="1441" y="229" font-size="15" font-weight="700" fill="#111827" text-anchor="end">→ GPIO 6</text>
+<text x="1151" y="247" font-size="12" fill="#6b7280">kettle</text>
+<rect x="1109" y="264" width="30" height="8" rx="4" fill="#2563eb"/>
+<text x="1151" y="273" font-size="15" font-weight="600" fill="#111827">Avoid  OUT</text>
+<text x="1441" y="273" font-size="15" font-weight="700" fill="#111827" text-anchor="end">→ GPIO 7</text>
+<text x="1151" y="291" font-size="12" fill="#6b7280">bathroom</text>
+<rect x="1109" y="308" width="30" height="8" rx="4" fill="#16a34a"/>
+<text x="1151" y="317" font-size="15" font-weight="600" fill="#111827">Button  S</text>
+<text x="1441" y="317" font-size="15" font-weight="700" fill="#111827" text-anchor="end">→ GPIO 16</text>
+<text x="1151" y="335" font-size="12" fill="#6b7280">bedroom</text>
+<rect x="1109" y="352" width="30" height="8" rx="4" fill="#e53935"/>
+<text x="1151" y="361" font-size="15" font-weight="600" fill="#111827">every  + / VCC</text>
+<text x="1441" y="361" font-size="15" font-weight="700" fill="#111827" text-anchor="end">→ + rail ← 3V3</text>
+<rect x="1109" y="396" width="30" height="8" rx="4" fill="#222222"/>
+<text x="1151" y="405" font-size="15" font-weight="600" fill="#111827">every  − / GND</text>
+<text x="1441" y="405" font-size="15" font-weight="700" fill="#111827" text-anchor="end">→ − rail ← G</text>
+<line x1="1109" y1="446" x2="1441" y2="446" stroke="#e5e7eb" stroke-width="2"/>
+<text x="1109" y="474" font-size="16" font-weight="700" fill="#1f2937">Before you power on</text>
+<circle cx="1115" cy="497" r="3.5" fill="#22c55e"/>
+<text x="1127" y="502" font-size="14" fill="#374151">Use 3V3, NOT 5V (pins are 3.3 V only)</text>
+<circle cx="1115" cy="521" r="3.5" fill="#22c55e"/>
+<text x="1127" y="526" font-size="14" fill="#374151">Pin order differs between modules: follow</text>
+<text x="1127" y="550" font-size="14" fill="#374151">the labels printed on each board</text>
+<circle cx="1115" cy="569" r="3.5" fill="#22c55e"/>
+<text x="1127" y="574" font-size="14" fill="#374151">Cable goes in the UART port</text>
+<circle cx="1115" cy="593" r="3.5" fill="#22c55e"/>
+<text x="1127" y="598" font-size="14" fill="#374151">Press RESET with the kettle upright, the</text>
+<text x="1127" y="622" font-size="14" fill="#374151">button released, nothing at the doorway</text>
+<circle cx="1115" cy="641" r="3.5" fill="#22c55e"/>
+<text x="1127" y="646" font-size="14" fill="#374151">Unplug the board while rewiring</text>
+<rect x="1101" y="682" width="348" height="44" rx="10" fill="#f0fdf4" stroke="#bbf7d0"/>
+<text x="1275.0" y="710" font-size="14" font-weight="600" fill="#166534" text-anchor="middle">ESP32 → phone hotspot (2.4 GHz) → Telegram</text>
+</svg>
